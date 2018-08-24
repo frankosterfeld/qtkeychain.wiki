@@ -7,6 +7,7 @@ cd /usr/src
 git clone https://github.com/frankosterfeld/qtkeychain.git
 cd qtkeychain
 mkdir build
+cd build
 cmake ..
 make
 </pre>
