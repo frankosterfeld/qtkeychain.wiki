@@ -1,6 +1,6 @@
 # Quick Start
 
-## Compilation
+## Compilation on Ubuntu Linux
 <pre>
 apt-get install git build-essential libqt4-dev cmake
 cd /usr/src
