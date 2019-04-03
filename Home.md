@@ -29,4 +29,15 @@ cd build
 cmake .. -DCMAKE_PREFIX_PATH=%QTDIR%\lib\cmake
 </pre>
 
+## Compilation on MacOS 
 
+* Qt5 should be already installed 
+* $QTDIR should point to the Qt install directory e.g ~/Qt/5.12.1/clang_64
+* install cmake (brew install cmake)
+* clone qtkeychain source
+* in a terminal, navigate to the qtkeychain source folder
+<pre>
+md build
+cd build
+cmake .. -DCMAKE_PREFIX_PATH=${QTDIR}/lib/cmake
+</pre>
