@@ -40,4 +40,5 @@ cmake .. -DCMAKE_PREFIX_PATH=%QTDIR%\lib\cmake
 md build
 cd build
 cmake .. -DCMAKE_PREFIX_PATH=${QTDIR}/lib/cmake
+make
 </pre>
