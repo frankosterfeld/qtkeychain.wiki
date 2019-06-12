@@ -27,6 +27,7 @@ For a debug build, pass -DCMAKE_BUILD_TYPE=Debug.
 mkdir build
 cd build
 cmake .. -DCMAKE_PREFIX_PATH=%QTDIR%\lib\cmake
+cmake --build .
 </pre>
 
 ## Compilation on MacOS 
