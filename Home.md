@@ -43,3 +43,9 @@ cd build
 cmake .. -DCMAKE_PREFIX_PATH=${QTDIR}/lib/cmake
 make
 </pre>
+
+## Compilation with VCPKG (all platforms)
+
+git clone https://github.com/microsoft/vcpkg
+.\vcpkg\bootstrap-vcpkg.bat
+.\vcpkg\vcpkg.exe install qtkeychain
